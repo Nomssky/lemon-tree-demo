@@ -54,14 +54,17 @@ Public facts used in the copy:
 
 Hosted locally as WOFF2; no CDN or Google Fonts request is made at runtime.
 
-- **Fraunces** (normal and italic variable subsets), SIL Open Font License 1.1.
-  License: `fonts/OFL-Fraunces.txt`.
+This concept uses:
+
+- **Archivo** (variable, weight and width axes), SIL Open Font License 1.1.
+  License: `fonts/OFL-Archivo.txt`. Copied from the existing
+  `demos/kayansah/assets/fonts/archivo-latin.woff2` file in this workspace.
 - **Karla** (normal variable subset), SIL Open Font License 1.1.
   License: `fonts/OFL-Karla.txt`.
 
-WOFF2 subsets were copied from the existing `demos/adara/assets/fonts/` folder
-in this workspace; the license texts were retrieved from the Google Fonts
-repository (`google/fonts`) on 28 December 2026.
+Fraunces (normal and italic) remains in `assets/fonts/` from the earlier
+concept and is not loaded by the current page. All fonts are hosted locally as
+WOFF2; no CDN or Google Fonts request is made at runtime.
 
 ## Demo notice
 
